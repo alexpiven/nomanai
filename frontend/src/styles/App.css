@@ -1,0 +1,85 @@
+/* Основные стили приложения */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Стили для Quill редактора */
+.ql-editor {
+  min-height: 300px;
+  font-size: 16px;
+  line-height: 1.6;
+  flex: 1;
+  padding: 16px;
+  color: #1f2937;
+  background-color: transparent;
+}
+
+/* Стили для подсвеченного текста */
+.ql-editor span {
+  display: inline;
+}
+
+/* Стили для манипуляций */
+.manipulation-critical {
+  border-left: 4px solid #dc2626;
+  background-color: rgba(220, 38, 38, 0.1);
+}
+
+.manipulation-high {
+  border-left: 4px solid #ea580c;
+  background-color: rgba(234, 88, 12, 0.1);
+}
+
+.manipulation-medium {
+  border-left: 4px solid #d97706;
+  background-color: rgba(217, 119, 6, 0.1);
+}
+
+.manipulation-low {
+  border-left: 4px solid #16a34a;
+  background-color: rgba(22, 163, 74, 0.1);
+}
+
+.manipulation-very-low {
+  border-left: 4px solid #6b7280;
+  background-color: rgba(107, 114, 128, 0.1);
+}
+
+/* Анимации */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .editor-container {
+    height: 300px;
+  }
+  
+  .recommendations-panel {
+    max-height: 300px;
+  }
+}
