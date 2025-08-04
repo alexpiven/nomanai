@@ -227,31 +227,10 @@ docker-compose up backend
 docker-compose up frontend
 ```
 
-## 🤝 Вклад в проект
-
-1. Fork репозитория
-2. Создайте feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit изменения (`git commit -m 'Add amazing feature'`)
-4. Push в branch (`git push origin feature/amazing-feature`)
-5. Откройте Pull Request
 
 ## 📄 Лицензия
 
 Этот проект лицензирован под MIT License - см. файл [LICENSE](LICENSE) для деталей.
-
-## 🆘 Поддержка
-
-- **Issues**: [GitHub Issues](https://github.com/your-repo/issues)
-- **Документация**: [Wiki](https://github.com/your-repo/wiki)
-- **Email**: support@noman-detector.com
-
-## 🔮 Планы развития
-
-- [ ] Многоязычная поддержка
-- [ ] Интеграция с популярными CMS
-- [ ] API для мобильных приложений
-- [ ] Расширенная аналитика
-- [ ] Машинное обучение на пользовательских данных
 
 ---
 
